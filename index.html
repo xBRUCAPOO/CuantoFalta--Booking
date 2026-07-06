@@ -5,7 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>CuantoFalta?</title>
 <meta name="description" content="Contador en tiempo real del tiempo restante hasta la salida y el próximo recreo." />
-<link rel="shortcut icon" href="Imgs/CauntoFalta_Reloj.png" type="image/x-icon">
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,200,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist+Pixel&display=swap" rel="stylesheet">
+
+<link rel="shortcut icon" href="Imgs/Logo_Texto.png" type="image/x-icon">
 <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -20,6 +24,10 @@
   <span class="corner corner--tr" aria-hidden="true"></span>
   <span class="corner corner--bl" aria-hidden="true"></span>
   <span class="corner corner--br" aria-hidden="true"></span>
+
+  <a class="volver" href="https://lovelynpj.github.io/Booking/" aria-label="Volver">
+    <span class="material-symbols-outlined">arrow_back</span>
+  </a>
 
   <button id="sound-toggle" class="sound-toggle" type="button" aria-pressed="false" aria-label="Activar sonido de avisos">
     <svg class="icon icon--on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
@@ -47,12 +55,12 @@
         <svg class="ring" viewBox="0 0 320 320" id="ring-svg" aria-hidden="true">
           <defs>
             <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#7ee8ff" />
-              <stop offset="100%" stop-color="#3fa9d6" />
+              <stop offset="0%" style="stop-color: var(--naranja-oscuro)" />
+              <stop offset="100%" style="stop-color: var(--hover-naranja)" />
             </linearGradient>
             <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%" stop-color="#9ff6ff" stop-opacity="0.55" />
-              <stop offset="100%" stop-color="#9ff6ff" stop-opacity="0" />
+              <stop offset="0%" style="stop-color: var(--naranja-oscuro)" stop-opacity="0.55" />
+              <stop offset="100%" style="stop-color: var(--hover-naranja)" stop-opacity="0" />
             </linearGradient>
           </defs>
           <circle class="ring-track" cx="160" cy="160" r="140" />
@@ -101,11 +109,10 @@
     </section>
 
     <footer class="footer">
-      <span>SISTEMA ESCOLAR</span><span class="dot-sep">·</span><span>TIEMPO REAL</span>
+      <span>EL TIEMPO QUE FALTA</span><span class="dot-sep">·</span><span> EN TIEMPO REAL</span>
     </footer>
 
   </main>
 
 <script src="script.js"></script>
 </body>
-</html>
